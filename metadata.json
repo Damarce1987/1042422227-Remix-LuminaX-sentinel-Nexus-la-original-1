@@ -1,0 +1,6 @@
+{
+  "name": "Sentinel Nexus Purifier & EarthViewer",
+  "description": "Sentinel Nexus Purifier, Cesium EarthViewer, Luminax GeoMining Intelligence & LuminaOfSol Enterprise: Resiliencia empresarial, blindaje tecnológico offshore, operaciones financieras cifradas E2E, Anycast L7 y persistencia automática de bitácora en LocalStorage cada 30 segundos.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
